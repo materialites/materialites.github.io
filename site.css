@@ -199,3 +199,7 @@ a.box.croisement-original { background: #fffaf4; }
 .grille-breves a:hover img { transform: translateY(-3px); }
 .grille-breves .breve-titre { display: block; margin-top: .6em; font-weight: 700; line-height: 1.3; color: #252122; }
 .grille-breves .breve-date { display: block; font-size: .85em; color: #8d8d8d; }
+/* récits (10/12) */
+.recit-encadre { border: 1px solid #e3e3e3; border-left: 4px solid var(--accent); padding: .8em 1.2em; margin: 1em 0 1.5em; background: #fafafa; }
+.recit-encadre h3 { margin: .2em 0; } .recit-encadre p:last-child { margin-bottom: 0; }
+.recit-texte { max-width: 42em; line-height: 1.7; color: #2f2f2f; } .recit-texte p { margin-bottom: 1em; } .recit-texte hr { margin: 1.5em 0; }
